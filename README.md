@@ -127,3 +127,9 @@ The model was evaluated using a separate test dataset.
 - Expand the dataset to include more tomato diseases.
 - Improve classification performance using additional training data.
 - Explore deployment options for easier access to the application.
+
+## Live Demo
+
+Try the application here:
+
+[Tomato Leaf Disease Classification – Live App](https://plant-disease-classification-ckv4rtbmdsdlqvlye3usma.streamlit.app/)
